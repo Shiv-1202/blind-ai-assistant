@@ -1,0 +1,15 @@
+{
+  "name": "Blind AI Assistant",
+  "short_name": "Blind AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101B2D",
+  "theme_color": "#101B2D",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
