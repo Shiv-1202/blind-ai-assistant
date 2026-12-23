@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #0B1424;
+    --card: #17263D;
+    --card-hover: #203653;
+    --cyan: #45D6E8;
+    --yellow: #FFD43B;
+    --white: #FFFFFF;
+    --muted: #B8C5D6;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    text-align: center;
+    min-height: 100vh;
+    padding: 25px 16px 40px;
+}
+
+/* HOME HEADER */
+
+.ai-eye {
+    width: 110px;
+    margin: 10px auto 18px;
+}
+
+.ai-eye svg {
+    width: 100%;
+    display: block;
+    filter: drop-shadow(0 0 12px var(--cyan));
+}
+
+h1 {
+    color: var(--yellow);
+    font-size: clamp(25px, 6vw, 34px);
+    margin-bottom: 10px;
+}
+
+p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* FEATURE BUTTONS */
+
+.features {
+    width: 100%;
+    max-width: 440px;
+    margin: 35px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.feature-btn {
+    width: 100%;
+    min-height: 105px;
+    background: var(--card);
+    color: white;
+    border: 1px solid #344A66;
+    border-radius: 20px;
+    padding: 18px;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    transition: 0.2s ease;
+}
+
+.feature-btn:hover {
+    border-color: var(--cyan);
+    background: var(--card-hover);
+    transform: translateY(-2px);
+}
+
+.feature-btn:active {
+    transform: scale(0.97);
+}
+
+.feature-icon {
+    font-size: 34px;
+}
+
+.feature-btn small {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: normal;
+}
+
+/* APP SCREEN */
+
+#screen {
+    width: 100%;
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 20px 15px;
+    background: var(--card);
+    border: 1px solid #344A66;
+    border-radius: 22px;
+    text-align: center;
+}
+
+#screen-title {
+    color: var(--cyan);
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+#screen-description {
+    width: 100%;
+}
+
+#screen-description button {
+    width: 100%;
+    min-height: 52px;
+    margin: 10px 0;
+    padding: 13px;
+    border: 1px solid var(--cyan);
+    border-radius: 14px;
+    background: #203B55;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#screen-description button:hover {
+    background: #28516D;
+}
+
+#screen-description button:active {
+    transform: scale(0.98);
+}
+
+#screen-description select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 12px;
+    background: #101B2D;
+    color: white;
+    border: 1px solid #45D6E8;
+    font-size: 16px;
+}
+
+#screen-description label {
+    display: block;
+    color: var(--muted);
+    margin-top: 15px;
+}
+
+/* CAMERA */
+
+#camera-preview,
+#reader-camera {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 16px;
+    background: #000;
+}
+
+#detection-canvas {
+    width: 100%;
+    height: 100%;
+}
+
+#objects {
+    text-align: center;
+    font-size: 16px;
+    color: var(--cyan);
+    margin-top: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* TEXT READER */
+
+#reader-result {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 12px;
+    background: #101B2D;
+    color: white;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+/* VOICE STATUS */
+
+#voice-result,
+#status {
+    margin: 15px 0;
+    padding: 12px;
+    background: #101B2D;
+    border-radius: 12px;
+    color: var(--cyan);
+    overflow-wrap: anywhere;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 14px 30px;
+    }
+
+    .ai-eye {
+        width: 95px;
+    }
+
+    .features {
+        margin-top: 28px;
+    }
+
+    .feature-btn {
+        min-height: 100px;
+        font-size: 17px;
+    }
+
+    #screen {
+        padding: 16px 12px;
+        margin-top: 20px;
+    }
+
+    #screen-title {
+        font-size: 21px;
+    }
+
+    #screen-description button {
+        min-height: 54px;
+        font-size: 16px;
+    }
+}
